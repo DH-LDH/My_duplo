@@ -37,3 +37,4 @@ source install/setup.bash
 
 # 실행 코드
   ros2 launch my_perception duplo_launch.py
+# My_duplo
